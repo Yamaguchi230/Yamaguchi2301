@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 壁紙ピッカーに表示される情報と、設定画面へのリンク -->
+<wallpaper xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/wallpaper_description"
+    android:settingsActivity="com.example.parallaxwallpaper.SettingsActivity"
+    android:thumbnail="@drawable/background" />

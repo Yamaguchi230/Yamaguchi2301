@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AndroidX を使わないため、プラットフォーム標準の Material テーマを使用 -->
+    <style name="AppTheme" parent="android:Theme.Material.Light.DarkActionBar">
+        <item name="android:colorPrimary">#2A2D5C</item>
+        <item name="android:colorPrimaryDark">#1A1C3D</item>
+        <item name="android:colorAccent">#7C8CFF</item>
+    </style>
+</resources>

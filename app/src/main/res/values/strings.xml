@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Parallax Wallpaper</string>
+    <string name="wallpaper_name">3D Parallax</string>
+    <string name="wallpaper_description">端末の傾きに合わせて3枚のレイヤーが動く、奥行きのあるライブ壁紙</string>
+    <string name="settings_title">パララックス設定</string>
+    <string name="depth_label">奥行きの強さ</string>
+    <string name="depth_hint">0.5倍（控えめ）〜 2倍（強め）。変更はすぐ壁紙に反映されます。</string>
+    <string name="set_wallpaper">壁紙に設定する</string>
+    <string name="no_picker">この端末ではライブ壁紙の設定画面を直接開けません。ホーム画面の壁紙設定から選んでください。</string>
+</resources>
